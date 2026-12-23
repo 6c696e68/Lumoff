@@ -1,0 +1,47 @@
+name: Bug report
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: If a display is stuck off, run `open lumoff://on` on the Mac or over SSH, or quit Lumoff.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened
+      description: Include what you expected and any error shown in the panel.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the panel
+        2. Turn off ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lumoff version or commit
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "26.1"
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Mac and displays
+      description: Mac model, each display, and how it is connected (HDMI, DisplayPort, USB-C, dock).
+    validations:
+      required: true
+  - type: input
+    id: remote
+    attributes:
+      label: Remote desktop app, if used

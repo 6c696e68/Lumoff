@@ -1,6 +1,30 @@
+<div align="center">
+
+<img src="docs/images/icon.png" width="128" height="128" alt="Lumoff app icon: a monitor with an on/off switch">
+
 # Lumoff
 
-Lumoff is a macOS menu bar app that turns physical displays off and on again while the Mac stays awake and usable over remote desktop. It is made for a Mac mini with one external display: when the last active display is turned off, Lumoff first creates a virtual display so a remote session still has a usable desktop, then disables the physical display.
+Turn your Mac's displays off and on from the menu bar while the Mac stays awake.
+
+[![CI](https://github.com/6c696e68/Lumoff/actions/workflows/ci.yml/badge.svg)](https://github.com/6c696e68/Lumoff/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-lightgrey.svg)
+
+[Tiếng Việt](README.vi.md)
+
+</div>
+
+Lumoff turns physical displays off and on again while the Mac stays awake and usable over remote desktop. It is made for a Mac mini with one external display: when the last active display is turned off, Lumoff first creates a virtual display so a remote session still has a usable desktop, then disables the physical display.
+
+## Features
+
+- One switch per physical display, in a menu bar panel
+- A global hotkey, Control Option Command D, for all displays
+- `lumoff://` URL commands that also work over SSH
+- A virtual display that keeps the desktop usable when every physical display is off
+- A guard process that turns displays back on after a quit or crash
+- English and Vietnamese interface
+- No third-party dependencies
 
 Lumoff has no Dock icon and no main window.
 
@@ -12,9 +36,12 @@ Lumoff has no Dock icon and no main window.
 
 ## Install
 
-Build a release with `scripts/release.sh` (see Release), then copy `dist/Lumoff.app` to `/Applications` and open it:
+There is no prebuilt download yet. Build Lumoff from source, copy it to `/Applications` and open it:
 
 ```
+git clone https://github.com/6c696e68/Lumoff.git
+cd Lumoff
+SIGN_IDENTITY=- scripts/release.sh
 ditto dist/Lumoff.app /Applications/Lumoff.app
 open /Applications/Lumoff.app
 ```
@@ -114,16 +141,10 @@ SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)" NOTARY_PROFILE=<pro
 
 With `NOTARY_PROFILE` set, the script runs `xcrun notarytool submit --wait` with that keychain profile, staples `dist/Lumoff.app`, validates the staple and zips the app again. No password is read or printed. Without `NOTARY_PROFILE`, the build is signed but not notarized and the script says so.
 
-## Tiếng Việt
+## Contributing
 
-Lumoff là ứng dụng thanh menu trên macOS, tắt và bật lại màn hình vật lý trong khi máy Mac vẫn thức và dùng được qua điều khiển từ xa. Khi tắt màn hình cuối cùng đang hoạt động, Lumoff tạo trước một màn hình ảo để phiên từ xa vẫn có màn hình để dùng.
+Bug reports and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, and follow the [Code of Conduct](CODE_OF_CONDUCT.md). Report security problems privately, as described in [SECURITY.md](SECURITY.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
-- Yêu cầu: macOS 14 trở lên, Apple silicon (arm64); cần Xcode 26 trở lên để build.
-- Cài đặt: chép `dist/Lumoff.app` vào `/Applications` rồi mở. Ứng dụng chỉ nằm trên thanh menu, không có biểu tượng trên Dock.
-- Dùng: bấm biểu tượng trên thanh menu để mở bảng. Mỗi màn hình vật lý có một công tắc; bảng có gợi ý phím tắt, mục "Mở khi đăng nhập" và "Thoát Lumoff".
-- Phím tắt: Control Option Command D bật tất cả nếu có màn hình đang tắt, ngược lại tắt tất cả.
-- Lệnh URL: `open lumoff://toggle`, `open lumoff://off`, `open lumoff://on`. Chạy được qua SSH, ví dụ `ssh mac 'open lumoff://on'`.
-- Khôi phục: trước lần tắt đầu tiên Lumoff khởi động tiến trình `--guard`. Khi ứng dụng thoát hoặc dừng đột ngột (kể cả `kill -9`), tiến trình này bật lại các màn hình đã tắt, thử lại trong tối đa 10 giây. Thoát bình thường thì Lumoff tự bật mọi màn hình trước khi thoát, giới hạn 5 giây.
-- Màn hình đang tắt bị rút dây vẫn giữ hàng và công tắc cho đến khi bạn bật lại; nếu macOS từ chối bật, Lumoff thử lại rồi báo lỗi. Hàng chỉ bị xóa khi còn màn hình thật khác dùng được; nếu không, hàng và màn hình ảo được giữ lại để bạn bật lại sau.
-- Giới hạn: dùng API riêng của CoreGraphics nên có thể hỏng sau khi cập nhật macOS; không có trên App Store; chưa kiểm chứng với RustDesk và AnyDesk; chỉ hỗ trợ macOS 14 trở lên trên arm64.
-- Build, test và release: xem các mục Build, Test, Release ở trên.
+## License
+
+Lumoff is available under the [MIT License](LICENSE).

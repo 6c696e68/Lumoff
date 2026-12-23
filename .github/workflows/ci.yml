@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Test
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run unit tests
+        run: >
+          xcodebuild
+          -project Lumoff.xcodeproj
+          -scheme Lumoff
+          -configuration Debug
+          -destination 'platform=macOS,arch=arm64'
+          -derivedDataPath build
+          CODE_SIGN_IDENTITY=-
+          test
+
+  package:
+    name: Package
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build an ad-hoc signed release
+        run: scripts/release.sh
+        env:
+          SIGN_IDENTITY: "-"
