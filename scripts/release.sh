@@ -36,6 +36,7 @@ fi
 echo "Lumoff $VERSION"
 
 step "Building Release"
+# Debug symbols are stripped because they contain the build machine's paths.
 rm -rf "$DERIVED"
 xcodebuild \
     -project "$PROJECT" \
@@ -49,6 +50,9 @@ xcodebuild \
     CODE_SIGN_IDENTITY="$SIGN_IDENTITY" \
     CODE_SIGN_INJECT_BASE_ENTITLEMENTS=NO \
     ENABLE_HARDENED_RUNTIME=YES \
+    DEPLOYMENT_POSTPROCESSING=YES \
+    STRIP_INSTALLED_PRODUCT=YES \
+    STRIP_STYLE=debugging \
     build >/dev/null
 
 APP="$DERIVED/Build/Products/Release/Lumoff.app"

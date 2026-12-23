@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Only the latest version on `main` receives security fixes.
+Only the latest release receives security fixes.
 
 ## Report a vulnerability
 
@@ -10,7 +10,7 @@ Do not open a public issue. Send a [private report](https://github.com/6c696e68/
 
 - what the problem is and what an attacker could do
 - the steps to reproduce it
-- the Lumoff commit and the macOS version
+- the Lumoff version and the macOS version
 
 ## What to know about Lumoff
 

@@ -4,6 +4,8 @@ This file lists the notable changes to Lumoff. The format is based on [Keep a Ch
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-24
+
 ### Added
 
 - Menu bar panel with one switch per physical display.
@@ -15,4 +17,5 @@ This file lists the notable changes to Lumoff. The format is based on [Keep a Ch
 - English and Vietnamese interface.
 - Liquid Glass app icon.
 
-[Unreleased]: https://github.com/6c696e68/Lumoff/commits/main
+[Unreleased]: https://github.com/6c696e68/Lumoff/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/6c696e68/Lumoff/releases/tag/v0.1.0

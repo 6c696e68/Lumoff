@@ -31,12 +31,17 @@ Lumoff has no Dock icon and no main window.
 ## Requirements
 
 - macOS 14 or later on Apple silicon (arm64). Intel Macs are not supported.
-- Xcode 26 or later to build from source, because the app icon is an Icon Composer document.
+- Xcode 26 or later, only to build from source, because the app icon is an Icon Composer document.
 - No third-party dependencies. The app is not sandboxed and uses private CoreGraphics APIs.
 
 ## Install
 
-There is no prebuilt download yet. Build Lumoff from source, copy it to `/Applications` and open it:
+1. Download the zip from the [latest release](https://github.com/6c696e68/Lumoff/releases/latest) and unzip it.
+2. Move `Lumoff.app` to `/Applications` and open it.
+
+The download is signed with a Developer ID and notarized by Apple.
+
+To build it from source instead:
 
 ```
 git clone https://github.com/6c696e68/Lumoff.git
