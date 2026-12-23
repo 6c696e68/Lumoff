@@ -6,7 +6,6 @@
 
 Turn your Mac's displays off and on from the menu bar while the Mac stays awake.
 
-[![CI](https://github.com/6c696e68/Lumoff/actions/workflows/ci.yml/badge.svg)](https://github.com/6c696e68/Lumoff/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-lightgrey.svg)
 
