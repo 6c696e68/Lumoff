@@ -131,7 +131,7 @@ SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)" scripts/release.sh
 SIGN_IDENTITY=- scripts/release.sh
 ```
 
-Any other value is passed to `codesign` with the hardened runtime and a secure timestamp. The script builds Release, verifies the signature, checks that `get-task-allow` is absent and writes `dist/Lumoff.app` and `dist/Lumoff-1.0.0.zip` (the zip name follows `MARKETING_VERSION` in `Lumoff.xcodeproj`).
+Any other value is passed to `codesign` with the hardened runtime and a secure timestamp. The script builds Release, verifies the signature, checks that `get-task-allow` is absent and writes `dist/Lumoff.app` and `dist/Lumoff-0.1.0.zip` (the zip name follows `MARKETING_VERSION` in `Lumoff.xcodeproj`).
 
 To notarize, also set `NOTARY_PROFILE` to a keychain profile created with `xcrun notarytool store-credentials`:
 
