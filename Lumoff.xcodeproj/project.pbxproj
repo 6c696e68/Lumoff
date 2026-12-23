@@ -1,0 +1,471 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D52BA9769AB57BEC1835AEB /* DisplaySystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0081469EF933008BF07C3B8E /* DisplaySystem.swift */; };
+		1F579D50AED73C299271153B /* HotKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CC736CE1DBB8B2D70FF569E /* HotKey.swift */; };
+		267144808295222A91DDF306 /* DisplayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A95BC82B11FA59598D43AC /* DisplayController.swift */; };
+		5A8BF2A2A14CB26A1734236B /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 15EE091E018ECDD76FB4F84F /* Localizable.xcstrings */; };
+		665525AD0F12DA106F68BF2D /* LumoffApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14939181CB5C2DA60242BE02 /* LumoffApp.swift */; };
+		6BEC1B2650FBBD7907CB3D5A /* InstanceForwarder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E07346A93D4479BB21F792D /* InstanceForwarder.swift */; };
+		85C9C039A868D9A5C90ADB7E /* RestoreGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD28AB252B8DA85CC39F90B /* RestoreGuard.swift */; };
+		8A304B536EA28D4AF83723DD /* DisplayControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F32BE0DD8935E4E603468BC0 /* DisplayControllerTests.swift */; };
+		991EE0FD796BC4F03E014959 /* InstanceForwarder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E07346A93D4479BB21F792D /* InstanceForwarder.swift */; };
+		A3FAB69D1C41630DEDCFEC5C /* RestoreGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD28AB252B8DA85CC39F90B /* RestoreGuard.swift */; };
+		A1C0471C0471C0471C047102 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0471C0471C0471C047101 /* AppIcon.icon */; };
+		AA2A20857248CC9CF2B267FB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B28786766DDC0DE1B74C248C /* Assets.xcassets */; };
+		BC99663C1DD3E1271BD420A5 /* DisplaySystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0081469EF933008BF07C3B8E /* DisplaySystem.swift */; };
+		CAF6F2B1F1945F4CF6103F06 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5CA49589F6940A4E4E51362 /* MenuView.swift */; };
+		D31459FAFFC5FD1D0A000C03 /* DisplayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A95BC82B11FA59598D43AC /* DisplayController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0081469EF933008BF07C3B8E /* DisplaySystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplaySystem.swift; sourceTree = "<group>"; };
+		14939181CB5C2DA60242BE02 /* LumoffApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LumoffApp.swift; sourceTree = "<group>"; };
+		15EE091E018ECDD76FB4F84F /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		355DC0A0F58A18A0065DAA9F /* LumoffTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LumoffTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E07346A93D4479BB21F792D /* InstanceForwarder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstanceForwarder.swift; sourceTree = "<group>"; };
+		9CC736CE1DBB8B2D70FF569E /* HotKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKey.swift; sourceTree = "<group>"; };
+		A1C0471C0471C0471C047101 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		B28786766DDC0DE1B74C248C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C3A95BC82B11FA59598D43AC /* DisplayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayController.swift; sourceTree = "<group>"; };
+		CAFA8107302004EDC5F21FBD /* Lumoff-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Lumoff-Bridging-Header.h"; sourceTree = "<group>"; };
+		CDD28AB252B8DA85CC39F90B /* RestoreGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestoreGuard.swift; sourceTree = "<group>"; };
+		EAE3D51882773D899F2CD9A4 /* Lumoff.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lumoff.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F32BE0DD8935E4E603468BC0 /* DisplayControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayControllerTests.swift; sourceTree = "<group>"; };
+		F5CA49589F6940A4E4E51362 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		8814C1C0B145F6EFFC6987E5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EAE3D51882773D899F2CD9A4 /* Lumoff.app */,
+				355DC0A0F58A18A0065DAA9F /* LumoffTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B55562F8C1580D7F2249415A = {
+			isa = PBXGroup;
+			children = (
+				C0B02D2C5B990FF65D7DE045 /* Lumoff */,
+				C22780AAAF71D97213BC45C2 /* LumoffTests */,
+				8814C1C0B145F6EFFC6987E5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C0B02D2C5B990FF65D7DE045 /* Lumoff */ = {
+			isa = PBXGroup;
+			children = (
+				A1C0471C0471C0471C047101 /* AppIcon.icon */,
+				B28786766DDC0DE1B74C248C /* Assets.xcassets */,
+				C3A95BC82B11FA59598D43AC /* DisplayController.swift */,
+				0081469EF933008BF07C3B8E /* DisplaySystem.swift */,
+				9CC736CE1DBB8B2D70FF569E /* HotKey.swift */,
+				6E07346A93D4479BB21F792D /* InstanceForwarder.swift */,
+				15EE091E018ECDD76FB4F84F /* Localizable.xcstrings */,
+				CAFA8107302004EDC5F21FBD /* Lumoff-Bridging-Header.h */,
+				14939181CB5C2DA60242BE02 /* LumoffApp.swift */,
+				F5CA49589F6940A4E4E51362 /* MenuView.swift */,
+				CDD28AB252B8DA85CC39F90B /* RestoreGuard.swift */,
+			);
+			path = Lumoff;
+			sourceTree = "<group>";
+		};
+		C22780AAAF71D97213BC45C2 /* LumoffTests */ = {
+			isa = PBXGroup;
+			children = (
+				F32BE0DD8935E4E603468BC0 /* DisplayControllerTests.swift */,
+			);
+			path = LumoffTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		79B75D36ACD1BC82C382D8F4 /* LumoffTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BDE7E6E71B4494F3ED9831E /* Build configuration list for PBXNativeTarget "LumoffTests" */;
+			buildPhases = (
+				B9196875C34375DF0F2F8FBC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LumoffTests;
+			packageProductDependencies = (
+			);
+			productName = LumoffTests;
+			productReference = 355DC0A0F58A18A0065DAA9F /* LumoffTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		96F89B238B9D7692612A7D31 /* Lumoff */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33B0EF0384E4DA598E4BB88A /* Build configuration list for PBXNativeTarget "Lumoff" */;
+			buildPhases = (
+				113EEC1EFE474D562535B53E /* Sources */,
+				0B0DF9167EDAE2D9886609C7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Lumoff;
+			packageProductDependencies = (
+			);
+			productName = Lumoff;
+			productReference = EAE3D51882773D899F2CD9A4 /* Lumoff.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6EC785F5FED30E593F5E3771 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					79B75D36ACD1BC82C382D8F4 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					96F89B238B9D7692612A7D31 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = BAF59B836430AB5D0C05F269 /* Build configuration list for PBXProject "Lumoff" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				vi,
+			);
+			mainGroup = B55562F8C1580D7F2249415A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8814C1C0B145F6EFFC6987E5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				96F89B238B9D7692612A7D31 /* Lumoff */,
+				79B75D36ACD1BC82C382D8F4 /* LumoffTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0B0DF9167EDAE2D9886609C7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1C0471C0471C0471C047102 /* AppIcon.icon in Resources */,
+				AA2A20857248CC9CF2B267FB /* Assets.xcassets in Resources */,
+				5A8BF2A2A14CB26A1734236B /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		113EEC1EFE474D562535B53E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				267144808295222A91DDF306 /* DisplayController.swift in Sources */,
+				0D52BA9769AB57BEC1835AEB /* DisplaySystem.swift in Sources */,
+				1F579D50AED73C299271153B /* HotKey.swift in Sources */,
+				6BEC1B2650FBBD7907CB3D5A /* InstanceForwarder.swift in Sources */,
+				665525AD0F12DA106F68BF2D /* LumoffApp.swift in Sources */,
+				CAF6F2B1F1945F4CF6103F06 /* MenuView.swift in Sources */,
+				A3FAB69D1C41630DEDCFEC5C /* RestoreGuard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9196875C34375DF0F2F8FBC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D31459FAFFC5FD1D0A000C03 /* DisplayController.swift in Sources */,
+				8A304B536EA28D4AF83723DD /* DisplayControllerTests.swift in Sources */,
+				BC99663C1DD3E1271BD420A5 /* DisplaySystem.swift in Sources */,
+				991EE0FD796BC4F03E014959 /* InstanceForwarder.swift in Sources */,
+				85C9C039A868D9A5C90ADB7E /* RestoreGuard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0C5A3BDB8E3ED089655B0AA5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lumoff/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lumoff.mac;
+				PRODUCT_NAME = Lumoff;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Lumoff/Lumoff-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		53D28EEA47F1CC3FBD3E2089 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9BE2EBAC7E0B164A2F13551A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lumoff/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lumoff.mac;
+				PRODUCT_NAME = Lumoff;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Lumoff/Lumoff-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		A83D55AD2813FFD00C5032E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lumoff.mac.tests;
+				PRODUCT_NAME = LumoffTests;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Lumoff/Lumoff-Bridging-Header.h";
+				TEST_HOST = "";
+			};
+			name = Release;
+		};
+		DB49AE34789E9DEBD2E7C638 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EA5DFD4391D647E8AB1B4C37 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.lumoff.mac.tests;
+				PRODUCT_NAME = LumoffTests;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/Lumoff/Lumoff-Bridging-Header.h";
+				TEST_HOST = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1BDE7E6E71B4494F3ED9831E /* Build configuration list for PBXNativeTarget "LumoffTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA5DFD4391D647E8AB1B4C37 /* Debug */,
+				A83D55AD2813FFD00C5032E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		33B0EF0384E4DA598E4BB88A /* Build configuration list for PBXNativeTarget "Lumoff" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C5A3BDB8E3ED089655B0AA5 /* Debug */,
+				9BE2EBAC7E0B164A2F13551A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BAF59B836430AB5D0C05F269 /* Build configuration list for PBXProject "Lumoff" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53D28EEA47F1CC3FBD3E2089 /* Debug */,
+				DB49AE34789E9DEBD2E7C638 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6EC785F5FED30E593F5E3771 /* Project object */;
+}
