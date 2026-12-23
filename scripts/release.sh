@@ -4,7 +4,7 @@
 #   SIGN_IDENTITY  required. "-" signs ad hoc; anything else is passed to
 #                  codesign with the hardened runtime and a secure timestamp.
 #   NOTARY_PROFILE optional. Keychain profile name for notarytool. When set,
-#                  the zip is submitted, the app is stapled and the zip rebuilt.
+#                  the app and the disk image are both notarized and stapled.
 #
 # No password is read or printed; notarytool uses the keychain profile only.
 
@@ -80,31 +80,43 @@ if ! lipo -archs "$APP/Contents/MacOS/Lumoff" | grep -qw arm64; then
     exit 1
 fi
 
+if [[ -n "${NOTARY_PROFILE:-}" && "$SIGN_IDENTITY" == "-" ]]; then
+    echo "error: notarization needs a Developer ID identity, not an ad-hoc signature" >&2
+    exit 1
+fi
+
 step "Packaging"
 mkdir -p dist
 DIST_APP="$ROOT/dist/Lumoff.app"
-ZIP="$ROOT/dist/Lumoff-${VERSION}.zip"
-rm -rf "$DIST_APP" "$ZIP"
+DMG="$ROOT/dist/Lumoff-${VERSION}.dmg"
+rm -rf "$DIST_APP" "$DMG"
 ditto "$APP" "$DIST_APP"
-ditto -c -k --keepParent "$DIST_APP" "$ZIP"
+
+# The app gets its own ticket, so it opens offline after it is copied out.
+if [[ -n "${NOTARY_PROFILE:-}" ]]; then
+    ZIP="$DERIVED/Lumoff.zip"
+    ditto -c -k --keepParent "$DIST_APP" "$ZIP"
+    step "Notarizing the app (keychain profile: $NOTARY_PROFILE)"
+    xcrun notarytool submit "$ZIP" --keychain-profile "$NOTARY_PROFILE" --wait
+    xcrun stapler staple "$DIST_APP"
+    codesign --verify --deep --strict --verbose=2 "$DIST_APP"
+fi
+
+step "Creating the disk image"
+scripts/make-dmg.sh "$DIST_APP" "$DMG"
+if [[ "$SIGN_IDENTITY" != "-" ]]; then
+    codesign --force --timestamp --sign "$SIGN_IDENTITY" "$DMG"
+fi
 
 if [[ -n "${NOTARY_PROFILE:-}" ]]; then
-    if [[ "$SIGN_IDENTITY" == "-" ]]; then
-        echo "error: notarization needs a Developer ID identity, not an ad-hoc signature" >&2
-        exit 1
-    fi
-    step "Submitting $ZIP to notarytool (keychain profile: $NOTARY_PROFILE)"
-    xcrun notarytool submit "$ZIP" --keychain-profile "$NOTARY_PROFILE" --wait
-    step "Stapling"
-    xcrun stapler staple "$DIST_APP"
-    xcrun stapler validate "$DIST_APP"
-    codesign --verify --deep --strict --verbose=2 "$DIST_APP"
-    rm -f "$ZIP"
-    ditto -c -k --keepParent "$DIST_APP" "$ZIP"
-    echo "Notarized and stapled: $ZIP"
+    step "Notarizing the disk image"
+    xcrun notarytool submit "$DMG" --keychain-profile "$NOTARY_PROFILE" --wait
+    xcrun stapler staple "$DMG"
+    xcrun stapler validate "$DMG"
+    echo "Notarized and stapled: $DMG"
 else
-    echo "NOTARY_PROFILE is not set: $ZIP is signed but NOT notarized."
+    echo "NOTARY_PROFILE is not set: $DMG is NOT notarized."
 fi
 
 echo "App: $DIST_APP"
-echo "Zip: $ZIP"
+echo "Disk image: $DMG"

@@ -5,7 +5,7 @@
 Lumoff là ứng dụng thanh menu trên macOS, tắt và bật lại màn hình vật lý trong khi máy Mac vẫn thức và dùng được qua điều khiển từ xa. Khi tắt màn hình cuối cùng đang hoạt động, Lumoff tạo trước một màn hình ảo để phiên từ xa vẫn có màn hình để dùng.
 
 - Yêu cầu: macOS 14 trở lên, Apple silicon (arm64); cần Xcode 26 trở lên để build.
-- Cài đặt: tải file zip ở [bản phát hành mới nhất](https://github.com/6c696e68/Lumoff/releases/latest), giải nén, chuyển `Lumoff.app` vào `/Applications` rồi mở. Bản tải về đã được Apple notarize. Ứng dụng chỉ nằm trên thanh menu, không có biểu tượng trên Dock.
+- Cài đặt: tải file `.dmg` ở [bản phát hành mới nhất](https://github.com/6c696e68/Lumoff/releases/latest), mở ra, kéo Lumoff vào thư mục Applications rồi mở app từ đó. Bản tải về đã được Apple notarize. Ứng dụng chỉ nằm trên thanh menu, không có biểu tượng trên Dock.
 - Dùng: bấm biểu tượng trên thanh menu để mở bảng. Mỗi màn hình vật lý có một công tắc; bảng có gợi ý phím tắt, mục "Mở khi đăng nhập" và "Thoát Lumoff".
 - Phím tắt: Control Option Command D bật tất cả nếu có màn hình đang tắt, ngược lại tắt tất cả.
 - Lệnh URL: `open lumoff://toggle`, `open lumoff://off`, `open lumoff://on`. Chạy được qua SSH, ví dụ `ssh mac 'open lumoff://on'`.

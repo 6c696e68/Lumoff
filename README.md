@@ -36,8 +36,9 @@ Lumoff has no Dock icon and no main window.
 
 ## Install
 
-1. Download the zip from the [latest release](https://github.com/6c696e68/Lumoff/releases/latest) and unzip it.
-2. Move `Lumoff.app` to `/Applications` and open it.
+1. Download the `.dmg` from the [latest release](https://github.com/6c696e68/Lumoff/releases/latest) and open it.
+2. Drag Lumoff to the Applications folder.
+3. Open Lumoff from Applications.
 
 The download is signed with a Developer ID and notarized by Apple.
 
@@ -136,7 +137,9 @@ SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)" scripts/release.sh
 SIGN_IDENTITY=- scripts/release.sh
 ```
 
-Any other value is passed to `codesign` with the hardened runtime and a secure timestamp. The script builds Release, verifies the signature, checks that `get-task-allow` is absent and writes `dist/Lumoff.app` and `dist/Lumoff-0.1.0.zip` (the zip name follows `MARKETING_VERSION` in `Lumoff.xcodeproj`).
+Any other value is passed to `codesign` with the hardened runtime and a secure timestamp. The script builds Release, verifies the signature, checks that `get-task-allow` is absent and writes `dist/Lumoff.app` and `dist/Lumoff-0.1.0.dmg` (the name follows `MARKETING_VERSION` in `Lumoff.xcodeproj`).
+
+The disk image is made by `scripts/make-dmg.sh` with [dmgbuild](https://github.com/dmgbuild/dmgbuild). It needs Python 3.11 or later and installs dmgbuild into `build/dmg-venv` on the first run.
 
 To notarize, also set `NOTARY_PROFILE` to a keychain profile created with `xcrun notarytool store-credentials`:
 
@@ -144,7 +147,7 @@ To notarize, also set `NOTARY_PROFILE` to a keychain profile created with `xcrun
 SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)" NOTARY_PROFILE=<profile> scripts/release.sh
 ```
 
-With `NOTARY_PROFILE` set, the script runs `xcrun notarytool submit --wait` with that keychain profile, staples `dist/Lumoff.app`, validates the staple and zips the app again. No password is read or printed. Without `NOTARY_PROFILE`, the build is signed but not notarized and the script says so.
+With `NOTARY_PROFILE` set, the script notarizes and staples the app, then the disk image, with `xcrun notarytool submit --wait` and that keychain profile. No password is read or printed. Without `NOTARY_PROFILE`, the build is signed but not notarized and the script says so.
 
 ## Contributing
 
